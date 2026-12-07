@@ -1,0 +1,26 @@
+
+# Generated dataset
+data/shelves/
+
+# Virtual environments
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Generated outputs
+runs/
+outputs/
+restock_report.txt
+filtered_restock_report.txt
+baseline_restock_report.txt
+
+# Environment variables
+.env
+
+# Editor settings
+.vscode/
+
